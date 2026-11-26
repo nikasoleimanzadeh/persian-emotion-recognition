@@ -1,0 +1,15 @@
+{
+  "model": "ParsBERT v2 weighted baseline",
+  "validation_accuracy_approx": 0.2803914188934889,
+  "validation_macro_f1_approx": 0.26680541087740034,
+  "human_review": {
+    "reviewed": 105,
+    "original_label_matches": 27,
+    "parsbert_matches": 35,
+    "both_match": 12,
+    "original_only": 15,
+    "parsbert_only": 23,
+    "neither": 55
+  },
+  "caveats": "105 examples deliberately balanced by original class; one reviewer; validation sample; not independent test performance"
+}

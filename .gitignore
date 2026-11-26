@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.pytest_cache/
+*.pyc
+*.zip
+*.csv
+.env
+.streamlit/secrets.toml
+model/*
+!model/README.md

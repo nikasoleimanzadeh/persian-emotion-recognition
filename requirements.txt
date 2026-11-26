@@ -1,0 +1,7 @@
+# Start in Python 3.11 or 3.12; initial install downloads substantial CPU PyTorch dependencies.
+streamlit>=1.42,<2
+transformers>=4.48,<6
+torch>=2.3,<3
+safetensors>=0.4.5,<1
+pandas>=2.1,<3
+numpy>=1.26,<3
